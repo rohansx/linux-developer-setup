@@ -1,0 +1,31 @@
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Local environment
+.env
+.env.local
+secrets/
+
+# Test outputs
+test-results/
+coverage/
