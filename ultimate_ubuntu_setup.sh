@@ -188,12 +188,13 @@ fi
 
 # Install modern CLI tools (Rust-based, blazing fast)
 echo -e "${YELLOW}Installing modern CLI tools...${NC}"
+# Note: exa is replaced by eza in newer Ubuntu
 apt-get install -y \
     bat \
     ripgrep \
     fd-find \
     fzf \
-    exa \
+    eza \
     htop \
     btop \
     ncdu \
@@ -229,9 +230,9 @@ eval "$(starship init zsh)"
 
 # Modern CLI aliases
 alias cat='batcat'
-alias ls='exa --icons'
-alias ll='exa -lah --icons'
-alias tree='exa --tree --icons'
+alias ls='eza --icons'
+alias ll='eza -lah --icons'
+alias tree='eza --tree --icons'
 alias find='fdfind'
 alias top='btop'
 
